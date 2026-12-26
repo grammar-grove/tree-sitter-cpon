@@ -1,0 +1,34 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "cpon",
+      "camelcase": "Cpon",
+      "scope": "source.cpon",
+      "path": ".",
+      "file-types": ["cpon"],
+      "highlights": "queries/highlights.scm",
+      "injections": "queries/injections.scm",
+      "locals": "queries/locals.scm",
+      "injection-regex": "^cpon$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "CPON (ChainPack Object Notation) grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Fanda Vacek",
+        "email": "fvacek@elektroline.cz"
+      },
+      {
+        "name": "Amaan Qureshi",
+        "email": "amaanq12@gmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-cpon"
+    }
+  }
+}

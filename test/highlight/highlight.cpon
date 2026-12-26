@@ -1,0 +1,13 @@
+// a request
+// <- comment
+<1: 1>i{1: "get"}
+// <- punctuation.bracket
+//          ^ string
+["text", 42, 2.5, true, null]
+// ^ string
+//       ^ number
+//           ^ float
+//                ^ boolean
+//                      ^ constant.builtin
+{"key": 1}
+// ^ label
